@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Benefits and risks of AI in student learning.">
+  <title>Benefits and Risks | AI and Student Learning</title><link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header"><a class="site-title" href="index.html">AI and Student Learning</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="data.html">Data</a><a href="research.html" aria-current="page">Benefits &amp; Risks</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav></header>
+  <main id="main" tabindex="-1">
+    <section class="intro">
+      <p class="label">Benefits and risks</p>
+      <h1>AI can support learning or replace it.</h1>
+      <p>The evidence does not support a simple claim that AI is always helpful or always harmful. The result depends on the task, the design of the tool, and how much thinking the student still does.</p>
+    </section>
+
+    <section id="evidence">
+      <h2>Explore the evidence</h2>
+      <fieldset hidden>
+        <legend>Evidence filter</legend>
+        <label for="evidence-filter">Show by evidence type</label>
+        <select id="evidence-filter">
+          <option value="all">All findings</option>
+          <option value="experiment">Learning experiments</option>
+          <option value="preprint">Preprints</option>
+          <option value="survey">Student surveys</option>
+        </select>
+      </fieldset>
+      <p id="filter-status" role="status"></p>
+      <p><strong>Task performance</strong> is the quality of work right now. <strong>Learning gain</strong> is an increase in understanding or skill after practice. <strong>Transfer</strong> means using that skill on a new problem.</p>
+    </section>
+    <section data-evidence-group>
+      <h2>Possible benefits</h2>
+      <article class="finding" data-evidence="experiment">
+        <h3>A custom AI tutor improved short-term physics results</h3>
+        <p>In a randomized study with 194 Harvard undergraduates, students using a purpose-built AI tutor learned more in less time than students in an active-learning class. The tutor gave structured guidance across two physics topics. The study measured short-term gains in that course.</p>
+        <p class="source-line"><a href="sources.html#src-12">[12] Kestin et al. (2025)</a></p>
+      </article>
+      <p class="section-lead">AI can make academic support faster and easier to access, especially when it helps students understand a process rather than only producing an answer.</p>
+      <article class="finding" data-evidence="preprint"><p class="evidence-label">Explanation and understanding</p><h3>Explanation-focused help can be more useful than solution generation.</h3><p>Two preregistered experiments found no overall effect. In exploratory analyses and a field study, students who used AI to explain ideas showed deeper understanding per topic than students who used it to generate solutions.</p><p class="source-line">Source: <a href="sources.html#src-3">[3] Lehmann, Cornelius, and Sting (2025)</a></p><p class="limit"><strong>Limit:</strong> The usage comparisons were exploratory and the cited version is a preprint.</p></article>
+      <article class="finding" data-evidence="survey"><p class="evidence-label">Access and student experience</p><h3>Students use AI for explanation, summarization, and idea generation.</h3><p>HEPI's 2025 survey reported common uses including explaining concepts, summarizing articles, and suggesting research ideas. In its 2026 survey, 49% said AI improved their student experience.</p><p class="source-line">Sources: <a href="sources.html#src-9">[9] HEPI 2025</a> and <a href="sources.html#src-10">[10] HEPI 2026</a></p><p class="limit"><strong>Limit:</strong> These are self-reported uses and opinions, not direct tests of learning.</p></article>
+      <article class="finding" data-evidence="experiment"><p class="evidence-label">Tool design</p><h3>Guardrails may preserve more of the learning process.</h3><p>In a high school mathematics experiment, a tutor-style AI with learning-focused guardrails largely avoided the later performance harm seen with unrestricted answer-oriented AI.</p><p class="source-line">Source: <a href="sources.html#src-1">[1] Bastani et al. (2025)</a></p><p class="limit"><strong>Limit:</strong> About 1,000 students in one school and one subject.</p></article>
+    </section>
+
+    <section data-evidence-group>
+      <h2>Possible risks</h2>
+      <p class="section-lead">The central risk is cognitive offloading: producing acceptable work without practicing the knowledge and decisions the assignment was designed to develop.</p>
+      <article class="finding" data-evidence="experiment"><p class="evidence-label">Unaided performance</p><h3>Better assisted performance can hide weaker independent performance.</h3><p>In the mathematics experiment, unrestricted AI improved practice performance, but students performed worse later when the AI was removed. Completing the immediate task did not guarantee durable learning.</p><p class="source-line">Source: <a href="sources.html#src-1">[1] Bastani et al. (2025)</a></p></article>
+      <article class="finding" data-evidence="experiment"><p class="evidence-label">Metacognition</p><h3>Students may rely on the tool instead of monitoring their own learning.</h3><p>In a university writing study, ChatGPT improved essays but did not produce significantly higher knowledge gain or transfer. The authors describe a risk of “metacognitive laziness.”</p><p class="source-line">Source: <a href="sources.html#src-2">[2] Fan et al. (2025)</a></p><p class="limit"><strong>Limit:</strong> 117 university students completing one writing task.</p></article>
+      <article class="finding" data-evidence="preprint"><p class="evidence-label">Early cognitive evidence</p><h3>Some possible cognitive effects remain uncertain.</h3><p>An essay-writing preprint reported differences in brain connectivity and writing behavior among participants using ChatGPT, search engines, or no tool. It raises questions but does not prove permanent or long-term harm.</p><p class="source-line">Source: <a href="sources.html#src-4">[4] Kosmyna et al. (2025)</a></p><p class="limit"><strong>Limit:</strong> Small sample, short writing task, fewer participants in the final session, and preprint status.</p></article>
+      <article class="finding" data-evidence="survey"><p class="evidence-label">Academic integrity</p><h3>Students already see AI-related cheating as common.</h3><p>In Pew's 2026 teen survey, 59% said students cheating with AI happens regularly at their school. Perception of prevalence is not the same as a verified cheating rate, but it shows that integrity concerns are part of students' experience.</p><p class="source-line">Source: <a href="sources.html#src-5">[5] Pew Research Center (2026)</a></p></article>
+    </section>
+
+    <section>
+      <h2>Why studies can disagree</h2>
+      <p>Kestin and colleagues compared a purpose-built physics tutor with an active-learning class and measured short-term learning. Bastani and colleagues examined high school math practice with different AI designs and assessed performance after AI was removed. Both the kind of support and the outcome being measured matter.</p>
+      <p>Deng and colleagues summarize dozens of experiments. Lawson and colleagues examine a problem with interpreting such comparisons: experiments can change the teaching activity and the tool at the same time, making it hard to isolate what caused the difference.</p>
+      <p class="source-line"><a href="sources.html#src-12">[12] Kestin et al.</a> · <a href="sources.html#src-1">[1] Bastani et al.</a> · <a href="sources.html#src-13">[13] Deng et al.</a> · <a href="sources.html#src-14">[14] Lawson et al.</a></p>
+      <h3>What to try when studying</h3>
+      <p class="large-copy">AI should not be judged only by the quality or speed of the final product. A better question is whether the student still has to retrieve knowledge, make decisions, explain reasoning, and check the result. Tools and assignments that preserve those actions are more likely to support learning.</p>
+      <p class="note">This conclusion is a synthesis of the sources, not a claim that every student, subject, or AI system will produce the same result.</p>
+    </section>
+  </main>
+  <footer><p><strong>Team hoops then eats</strong> · CSE 194 · Fall 2026</p><p><a href="sources.html">View all sources</a></p></footer>
+</body>
+</html>

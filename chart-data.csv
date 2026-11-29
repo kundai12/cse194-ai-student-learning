@@ -1,0 +1,12 @@
+chart,response,survey_year,percent,source_id,source_url
+"U.S. teens: amount of schoolwork with chatbot help","All or most schoolwork",2025,"10",5,"https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+"U.S. teens: amount of schoolwork with chatbot help","Some schoolwork",2025,"21",5,"https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+"U.S. teens: amount of schoolwork with chatbot help","A little schoolwork",2025,"23",5,"https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+"U.S. teens: amount of schoolwork with chatbot help","Do not use this way",2025,"45",5,"https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+"U.S. teens: ChatGPT use for schoolwork","2023",2023,"13",8,"https://www.pewresearch.org/short-reads/2023/11/16/about-1-in-5-us-teens-whove-heard-of-chatgpt-have-used-it-for-schoolwork/"
+"U.S. teens: ChatGPT use for schoolwork","2024",2024,"26",7,"https://www.pewresearch.org/short-reads/2025/01/15/about-a-quarter-of-us-teens-have-used-chatgpt-for-schoolwork-double-the-share-in-2023/"
+"Full-time UK undergraduates: HEPI survey","Use AI in some way",2025,"95",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+"Full-time UK undergraduates: HEPI survey","Use generative AI for assessed work",2025,"94",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+"Full-time UK undergraduates: HEPI survey","Say AI improved student experience",2025,"49",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+"Full-time UK undergraduates: HEPI survey","Say AI skills are essential",2025,"68",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+"Full-time UK undergraduates: HEPI survey","Say staff help develop AI skills",2025,"48",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
