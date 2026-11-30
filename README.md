@@ -11,13 +11,19 @@ This is a CSE 194 group project at UC San Diego. The site brings together survey
 3. Open `index.html` in a web browser. No installation or build step is needed.
 4. To check that the site is working, switch between examples in the Study-Move Lab. Open **Data** to view the charts or download the CSV, and open **Sources** to see the bibliography.
 
-## Course staff contact
+## Team and course staff contacts
 
-- Name: Kun Dai
-- Email: kdai@ucsd.edu
+Team Hoops Then Eats
+
+- John Ecdao (Matthew): jecdao@ucsd.edu
+- Alex Chen: alc058@ucsd.edu
+- Kun Dai: kdai@ucsd.edu
+- Dunstan Joseph Leogo: dleogo@ucsd.edu
+- Tanmay Deshmukh: tpdeshmukh@ucsd.edu
 
 ## Maintenance
 
 Last updated: November 30, 2026.
 
-After the course ends, we plan to keep the site available as a course project. We do not plan to update it on a regular schedule. For questions, corrections, or broken links, contact Kun Dai at kdai@ucsd.edu.
+After the course ends, we plan to keep the site available as a course project. We do not plan to update it on a regular schedule. For questions, corrections, or broken links, contact any team member listed above.
+
