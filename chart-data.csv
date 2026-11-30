@@ -10,3 +10,7 @@ chart,response,survey_year,percent,source_id,source_url
 "Full-time UK undergraduates: HEPI survey","Say AI improved student experience",2025,"49",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
 "Full-time UK undergraduates: HEPI survey","Say AI skills are essential",2025,"68",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
 "Full-time UK undergraduates: HEPI survey","Say staff help develop AI skills",2025,"48",10,"https://www.hepi.ac.uk/reports/student-generative-ai-survey-2026/"
+"U.S. teens: all or most schoolwork with chatbot help, by household income","All U.S. teens",2025,"10",5,"https://www.pewresearch.org/internet/2026/02/24/how-teens-use-and-view-ai/"
+"U.S. teens: all or most schoolwork with chatbot help, by household income","Under $30,000",2025,"20",6,"https://www.pewresearch.org/internet/2026/02/24/demographic-differences-in-how-teens-use-and-view-ai/"
+"U.S. teens: all or most schoolwork with chatbot help, by household income","$30,000 to $74,999",2025,"15",6,"https://www.pewresearch.org/internet/2026/02/24/demographic-differences-in-how-teens-use-and-view-ai/"
+"U.S. teens: all or most schoolwork with chatbot help, by household income","$75,000 or more",2025,"7",6,"https://www.pewresearch.org/internet/2026/02/24/demographic-differences-in-how-teens-use-and-view-ai/"
