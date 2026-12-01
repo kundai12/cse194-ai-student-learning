@@ -6,12 +6,25 @@ This is a CSE 194 group project at UC San Diego. The site brings together survey
 
 ## Run locally
 
+No installation or build step is needed. The site is plain HTML, CSS, and JavaScript.
+
+**Option A: clone with Git**
+
+1. Run `git clone https://github.com/kundai12/cse194-ai-student-learning.git`
+2. Open the new `cse194-ai-student-learning` folder.
+3. Open `index.html` in a web browser.
+
+**Option B: download a ZIP**
+
 1. Open the [GitHub repository](https://github.com/kundai12/cse194-ai-student-learning) and select **Code → Download ZIP**.
 2. Extract the ZIP and open the extracted folder. Keep the HTML, CSS, JavaScript, and CSV files together.
-3. Open `index.html` in a web browser. No installation or build step is needed.
-4. To check that the site is working, switch between examples in the Study-Move Lab. Open **Data** to view the charts or download the CSV, and open **Sources** to see the bibliography.
+3. Open `index.html` in a web browser.
+
+**Check that it works:** On the Home page, switch between examples in the Study-Move Lab. On **Benefits & Risks**, change the evidence filter. Open **Data** to view the charts or download the CSV, and open **Sources** to see the bibliography.
 
 ## Team and course staff contacts
+
+**Contact person for course staff:** Dunstan Joseph Leogo, dleogo@ucsd.edu. We will reply within 24 hours during grading.
 
 Team Hoops Then Eats
 
@@ -25,5 +38,8 @@ Team Hoops Then Eats
 
 Last updated: November 30, 2026.
 
-After the course ends, we plan to keep the site available as a course project. We do not plan to update it on a regular schedule. For questions, corrections, or broken links, contact any team member listed above.
+After the course ends, we plan to keep the site available as a course project. We do not plan to update it on a regular schedule. For questions, corrections, or broken links, contact Dunstan Joseph Leogo (dleogo@ucsd.edu).
 
+## AI use disclosure
+
+Our team used AI tools, including Claude, to help write and edit code for this website and to help edit text. Team members chose the topic and sources, reviewed AI suggestions, and checked the statistics and citations against the original sources. The same disclosure appears on the site's About page.
