@@ -44,21 +44,6 @@ document.querySelectorAll("[data-tabs]").forEach((tabs) => {
   });
 });
 
-document.querySelectorAll("[data-lab]").forEach((lab) => {
-  const choices = lab.querySelector("[data-lab-choices]");
-  if (!choices) return;
-  choices.hidden = false;
-
-  const update = () => {
-    const checked = choices.querySelector("input:checked");
-    lab.querySelectorAll("[data-move]").forEach((el) => (el.hidden = el.dataset.move !== checked.value));
-    lab.querySelector("[data-lab-status]").textContent = `Showing: ${checked.parentElement.textContent.trim()}`;
-  };
-
-  choices.onchange = update;
-  update();
-});
-
 
 const evidenceFilter = document.querySelector("#evidence-filter");
 
