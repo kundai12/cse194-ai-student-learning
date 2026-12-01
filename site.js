@@ -1,15 +1,14 @@
-const labChoices = document.querySelector("#lab-choices");
-
-if (labChoices) {
-  const examples = [...document.querySelectorAll("[data-move]")];
-  const labStatus = document.querySelector("#lab-status");
+for (const lab of document.querySelectorAll("[data-lab]")) {
+  const labChoices = lab.querySelector("[data-lab-choices]");
+  const examples = [...lab.querySelectorAll("[data-move]")];
+  const labStatus = lab.querySelector("[data-lab-status]");
 
   function showExample() {
     const selected = labChoices.querySelector("input:checked").value;
     for (const example of examples) {
       example.hidden = example.dataset.move !== selected;
     }
-    const heading = examples.find(example => !example.hidden).querySelector("h3");
+    const heading = examples.find(example => !example.hidden).querySelector("h4");
     labStatus.textContent = "Showing example: " + heading.textContent;
   }
 
