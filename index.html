@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +9,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="site.js" defer></script>
 </head>
+
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
@@ -25,128 +27,16 @@
     <section class="intro">
       <p class="label">CSE 194 Final Project · Fall 2026</p>
       <h1>How does AI affect student learning?</h1>
-      <p>AI can help students explain concepts, review readings, edit writing, and solve problems. It can also make it easier to finish a task without practicing the thinking that the task was meant to develop.</p>
-      <p>Across the studies we reviewed, the effect of AI appears to depend on how it is used. Several studies found that AI was more likely to support learning when it gave explanations, hints, questions, or feedback, and more likely to replace learning when it simply supplied a finished answer. The evidence is still limited, and you can judge it for yourself on the <a href="research.html">Benefits &amp; Risks</a> and <a href="sources.html">Sources</a> pages.</p>
-      <p class="note"><strong>Important:</strong> The sources examine different populations and tasks. Survey percentages from U.S. teens and UK undergraduates are not directly comparable to results from controlled learning experiments.</p>
-    </section>
-
-    <section id="study-lab">
-      <h2>Study-Move Lab</h2>
-      <p>Try three ways to ask for help with the same task. These replies are written examples.</p>
-
-      <div class="lab" data-lab>
-        <h3>Math problem</h3>
-        <p><strong>Practice problem:</strong> Solve 3(x − 2) = 12.</p>
-        <fieldset data-lab-choices hidden>
-          <legend>Choose how to ask for help</legend>
-          <label><input type="radio" name="study-move-math" value="answer" checked> Give me the answer</label>
-          <label><input type="radio" name="study-move-math" value="hint"> Give me a hint</label>
-          <label><input type="radio" name="study-move-math" value="feedback"> Check my reasoning</label>
-        </fieldset>
-        <p class="sr-only" role="status" data-lab-status></p>
-        <article class="finding" data-move="answer">
-          <h4>Give me the answer</h4>
-          <p><strong>Example reply:</strong> Divide both sides by 3 to get x − 2 = 4. Add 2 to both sides. The answer is x = 6.</p>
-          <p><strong>What you practice:</strong> You can follow a worked solution. Try solving a similar problem on your own to check what stuck.</p>
-        </article>
-        <article class="finding" data-move="hint">
-          <h4>Give me a hint</h4>
-          <p><strong>Example reply:</strong> What operation would undo the multiplication by 3? Apply it to both sides, then decide how to isolate x.</p>
-          <p><strong>What you practice:</strong> You choose and carry out each step yourself.</p>
-        </article>
-        <article class="finding" data-move="feedback">
-          <h4>Check my reasoning</h4>
-          <p><strong>Your attempt:</strong> I divided both sides by 3, got x − 2 = 4, then subtracted 2 to get x = 2.</p>
-          <p><strong>Example reply:</strong> Your first step is correct. To undo subtracting 2 from x, what should you do to both sides?</p>
-          <p><strong>What you practice:</strong> You explain your work and correct a specific mistake.</p>
-        </article>
-      </div>
-
-      <div class="lab" data-lab>
-        <h3>Essay assignment</h3>
-        <p><strong>Practice prompt:</strong> Write an essay on how human activity in 19th-century California affected the northern elephant seal.</p>
-        <fieldset data-lab-choices hidden>
-          <legend>Choose how to ask for help</legend>
-          <label><input type="radio" name="study-move-essay" value="answer" checked> Write the essay for me</label>
-          <label><input type="radio" name="study-move-essay" value="hint"> Help me get started</label>
-          <label><input type="radio" name="study-move-essay" value="feedback"> Give feedback on my outline</label>
-        </fieldset>
-        <p class="sr-only" role="status" data-lab-status></p>
-        <article class="finding" data-move="answer">
-          <h4>Write the essay for me</h4>
-          <p><strong>Example reply:</strong> “In the 1800s, hunters along the California coast killed northern elephant seals for the oil in their blubber. By the end of the century, the species was thought to be extinct…” The reply continues with a complete essay, including a thesis, body paragraphs, and a conclusion.</p>
-          <p><strong>What you practice:</strong> You read a finished essay, but you skip choosing a focus, finding evidence, and organizing an argument. If your course allows it, compare it with an outline you wrote first.</p>
-        </article>
-        <article class="finding" data-move="hint">
-          <h4>Help me get started</h4>
-          <p><strong>Example reply:</strong> Start by narrowing the topic. Do you want to explain why the seals were hunted, how close they came to disappearing, or how they recovered? Pick one, then look for two reliable sources on it, such as a government wildlife agency or a scientific article. What claim could those sources help you support?</p>
-          <p><strong>What you practice:</strong> You choose the focus, find the evidence, and build the argument yourself.</p>
-        </article>
-        <article class="finding" data-move="feedback">
-          <h4>Give feedback on my outline</h4>
-          <p><strong>Your attempt:</strong> Thesis: Hunting in California wiped out the northern elephant seal. 1. Seals were hunted for oil in the 1800s. 2. By the 1890s, very few were left. 3. Seals live on California beaches again today.</p>
-          <p><strong>Example reply:</strong> Your first two points follow the history in order. Your thesis says the seals were wiped out, but your third point shows they came back. How could you revise the thesis so it covers both the decline and the recovery? What evidence will you use to explain how they recovered?</p>
-          <p><strong>What you practice:</strong> You revise your own argument after feedback on a specific weakness.</p>
-        </article>
-      </div>
-
-      <div class="lab" data-lab>
-        <h3>Debugging code</h3>
-        <p><strong>Practice problem:</strong> This Python function should print the average of the scores, 90.0. It prints 63.333333333333336 instead.</p>
-<pre><code>def average(scores):
-    total = 0
-    for i in range(1, len(scores)):
-        total += scores[i]
-    return total / len(scores)
-
-print(average([80, 90, 100]))</code></pre>
-        <fieldset data-lab-choices hidden>
-          <legend>Choose how to ask for help</legend>
-          <label><input type="radio" name="study-move-code" value="answer" checked> Fix my code</label>
-          <label><input type="radio" name="study-move-code" value="hint"> Give me a hint about where the bug is</label>
-          <label><input type="radio" name="study-move-code" value="feedback"> Explain why my fix didn't work</label>
-        </fieldset>
-        <p class="sr-only" role="status" data-lab-status></p>
-        <article class="finding" data-move="answer">
-          <h4>Fix my code</h4>
-          <p><strong>Example reply:</strong> The loop starts at index 1, so it skips the first score. Change the loop to <code>for score in scores:</code> and add <code>score</code> to the total. The function then prints 90.0.</p>
-          <p><strong>What you practice:</strong> You get working code, but you don't practice finding the bug yourself. Try explaining in your own words why the old loop was wrong.</p>
-        </article>
-        <article class="finding" data-move="hint">
-          <h4>Give me a hint about where the bug is</h4>
-          <p><strong>Example reply:</strong> The division looks fine, so check the loop. Add <code>print(i)</code> inside it. Which positions in the list does it visit, and which one is missing?</p>
-          <p><strong>What you practice:</strong> You trace the program yourself and find the bug with a simple debugging habit.</p>
-        </article>
-        <article class="finding" data-move="feedback">
-          <h4>Explain why my fix didn't work</h4>
-          <p><strong>Your attempt:</strong> I thought the division was wrong, so I changed it to <code>total / (len(scores) - 1)</code>. Now it prints 95.0.</p>
-          <p><strong>Example reply:</strong> Dividing by the number of scores is correct for an average, so the bug is somewhere else. Print <code>total</code> before the return. It shows 190, but 80 + 90 + 100 is 270. Which score never got added?</p>
-          <p><strong>What you practice:</strong> You test your own idea, see why it didn't work, and look for the real cause.</p>
-        </article>
-      </div>
-
-      <p class="method-note"><strong>How students actually ask:</strong> These examples are written by our team, but real student requests look similar. Anthropic analyzed 574,740 student conversations with its Claude chatbot and found both requests for direct answers and collaborative back-and-forth, such as asking for explanations or feedback. <a href="sources.html#src-11">[11] Anthropic (2025)</a>. <strong>Caution:</strong> The report was published by the company that makes Claude and covers only its own product.</p>
-      <p><a href="research.html">Read the evidence on tutor design and independent practice</a></p>
-    </section>
-
-    <section id="numbers">
-      <h2>A quick view of the data</h2>
-      <p class="section-lead">These numbers show how common AI use has become. They describe reported behavior and opinions, not learning outcomes.</p>
-      <div class="summary-grid">
-        <article class="summary-card">
-          <p class="number">54%</p>
-          <h3>U.S. teens used chatbots for schoolwork</h3>
-          <p>Pew surveyed 1,458 U.S. teens ages 13-17 in 2025. A separate RAND survey also found that 54% of students used AI for schoolwork in 2025.</p>
-          <a class="text-link" href="sources.html#src-5">[5] Pew Research Center (2026)</a> · <a class="text-link" href="sources.html#src-19">[19] RAND (2025)</a>
-        </article>
-        <article class="summary-card">
-          <p class="number">95%</p>
-          <h3>UK undergraduates used AI in some form</h3>
-          <p>HEPI surveyed 1,054 full-time UK undergraduates in 2025.</p>
-          <a class="text-link" href="sources.html#src-10">[10] HEPI (2026)</a>
-        </article>
-      </div>
-      <p><a href="data.html">See the data charts and survey details →</a></p>
+      <p>AI can help students explain concepts, review readings, edit writing, and solve problems. It can also make it
+        easier to finish a task without practicing the thinking that the task was meant to develop.</p>
+      <p>Across the studies we reviewed, the effect of AI appears to depend on how it is used. Several studies found
+        that AI was more likely to support learning when it gave explanations, hints, questions, or feedback, and more
+        likely to replace learning when it simply supplied a finished answer. The evidence is still limited, and you can
+        judge it for yourself on the <a href="research.html">Benefits &amp; Risks</a> and <a
+          href="sources.html">Sources</a> pages.</p>
+      <p class="note"><strong>Important:</strong> The sources examine different populations and tasks. Survey
+        percentages from U.S. teens and UK undergraduates are not directly comparable to results from controlled
+        learning experiments.</p>
     </section>
 
     <section>
@@ -178,32 +68,207 @@ print(average([80, 90, 100]))</code></pre>
         <li>Try the task yourself before asking AI.</li>
         <li>Ask for a hint, explanation, example, or question instead of a finished answer.</li>
         <li>Explain the answer back in your own words.</li>
-        <li>Check facts, calculations, quotations, and citations. Researchers stress fact-checking AI output as a core skill <a href="sources.html#src-15">[15]</a>.</li>
+        <li>Check facts, calculations, quotations, and citations. Researchers stress fact-checking AI output as a core
+          skill <a href="sources.html#src-15">[15]</a>.</li>
         <li>After using AI, try a similar task without it.</li>
         <li>Follow the policy for the course and assignment.</li>
       </ol>
-      <p class="small">These suggestions are our team's reading of patterns in the research. They are not a validated method or a guarantee of learning.</p>
+      <p class="small">These suggestions are our team's reading of patterns in the research. They are not a validated
+        method or a guarantee of learning.</p>
       <h3>Examples of course AI policies</h3>
-      <p>School AI policies are spreading quickly. Gallup and the Walton Family Foundation found that the share of K-12 students who say their school has an AI policy rose from 51% to 74% between 2025 and 2026 <a href="sources.html#src-21">[21]</a>, and their earlier survey linked clear policies with more student use <a href="sources.html#src-20">[20]</a>. RAND found that guidance for students still lags behind how fast use is growing <a href="sources.html#src-19">[19]</a>.</p>
+      <p>School AI policies are spreading quickly. Gallup and the Walton Family Foundation found that the share of K-12
+        students who say their school has an AI policy rose from 51% to 74% between 2025 and 2026 <a
+          href="sources.html#src-21">[21]</a>, and their earlier survey linked clear policies with more student use <a
+          href="sources.html#src-20">[20]</a>. RAND found that guidance for students still lags behind how fast use is
+        growing <a href="sources.html#src-19">[19]</a>.</p>
       <p>The examples below are fictional. Check the instructions for your own assignment.</p>
       <ul class="plain-list">
-        <li><strong>AI use prohibited:</strong> For an individual take-home exam, use only the resources your instructor permits.</li>
-        <li><strong>Practice only:</strong> Ask for extra practice questions before a graded problem set. Complete the work you submit independently.</li>
-        <li><strong>Permitted with disclosure:</strong> If a writing assignment permits AI feedback, document the tool and what it helped with, then make and verify your own revisions.</li>
+        <li><strong>AI use prohibited:</strong> For an individual take-home exam, use only the resources your instructor
+          permits.</li>
+        <li><strong>Practice only:</strong> Ask for extra practice questions before a graded problem set. Complete the
+          work you submit independently.</li>
+        <li><strong>Permitted with disclosure:</strong> If a writing assignment permits AI feedback, document the tool
+          and what it helped with, then make and verify your own revisions.</li>
       </ul>
     </section>
 
+    <section id="study-lab">
+      <h2>Study-Move Lab</h2>
+      <p>Try three ways to ask for help with the same task. These replies are written examples.</p>
+      <div class="tab-bar" data-tabs>
+    <div class="tabs" role="tablist" aria-label="Practice subjects">
+      <button id="tab-math" class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-math" data-target="math" tabindex="0">Math</button>
+      <button id="tab-essay" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-essay" data-target="essay" tabindex="-1">Essay</button>
+      <button id="tab-code" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-code" data-target="code" tabindex="-1">Code</button>
+    </div>
+
+    <!-- MATH LAB -->
+    <div id="panel-math" class="lab" role="tabpanel" aria-labelledby="tab-math" data-tab="math" data-lab>
+      <h3>Math problem</h3>
+      <p><strong>Practice problem:</strong> Solve 3(x − 2) = 12.</p>
+
+      <fieldset data-lab-choices hidden>
+        <legend>Choose how to ask for help</legend>
+        <label><input type="radio" name="study-move-math" value="answer" checked> Give me the answer</label>
+        <label><input type="radio" name="study-move-math" value="hint"> Give me a hint</label>
+        <label><input type="radio" name="study-move-math" value="feedback"> Check my reasoning</label>
+      </fieldset>
+
+      <p class="sr-only" role="status" data-lab-status></p>
+
+      <article class="finding" data-move="answer">
+        <h4>Give me the answer</h4>
+        <p><strong>Example reply:</strong> Divide both sides by 3 to get x − 2 = 4. Add 2 to both sides. The answer is x = 6.</p>
+        <p><strong>What you practice:</strong> You can follow a worked solution. Try solving a similar problem on your own to check what stuck.</p>
+      </article>
+
+      <article class="finding" data-move="hint">
+        <h4>Give me a hint</h4>
+        <p><strong>Example reply:</strong> What operation would undo the multiplication by 3? Apply it to both sides, then decide how to isolate x.</p>
+        <p><strong>What you practice:</strong> You choose and carry out each step yourself.</p>
+      </article>
+
+      <article class="finding" data-move="feedback">
+        <h4>Check my reasoning</h4>
+        <p><strong>Your attempt:</strong> I divided both sides by 3, got x − 2 = 4, then subtracted 2 to get x = 2.</p>
+        <p><strong>Example reply:</strong> Your first step is correct. To undo subtracting 2 from x, what should you do to both sides?</p>
+        <p><strong>What you practice:</strong> You explain your work and correct a specific mistake.</p>
+      </article>
+    </div>
+
+    <!-- ESSAY LAB -->
+    <div id="panel-essay" class="lab" role="tabpanel" aria-labelledby="tab-essay" data-tab="essay" data-lab hidden>
+      <h3>Essay assignment</h3>
+      <p><strong>Practice prompt:</strong> Write an essay on how human activity in 19th-century California affected the northern elephant seal.</p>
+
+      <fieldset data-lab-choices hidden>
+        <legend>Choose how to ask for help</legend>
+        <label><input type="radio" name="study-move-essay" value="answer" checked> Write the essay for me</label>
+        <label><input type="radio" name="study-move-essay" value="hint"> Help me get started</label>
+        <label><input type="radio" name="study-move-essay" value="feedback"> Give feedback on my outline</label>
+      </fieldset>
+
+      <p class="sr-only" role="status" data-lab-status></p>
+
+      <article class="finding" data-move="answer">
+        <h4>Write the essay for me</h4>
+        <p><strong>Example reply:</strong> “In the 1800s, hunters along the California coast killed northern elephant seals for the oil in their blubber. By the end of the century, the species was thought to be extinct…” The reply continues with a complete essay, including a thesis, body paragraphs, and a conclusion.</p>
+        <p><strong>What you practice:</strong> You read a finished essay, but you skip choosing a focus, finding evidence, and organizing an argument. If your course allows it, compare it with an outline you wrote first.</p>
+      </article>
+
+      <article class="finding" data-move="hint">
+        <h4>Help me get started</h4>
+        <p><strong>Example reply:</strong> Start by narrowing the topic. Do you want to explain why the seals were hunted, how close they came to disappearing, or how they recovered? Pick one, then look for two reliable sources on it, such as a government wildlife agency or a scientific article. What claim could those sources help you support?</p>
+        <p><strong>What you practice:</strong> You choose the focus, find the evidence, and build the argument yourself.</p>
+      </article>
+
+      <article class="finding" data-move="feedback">
+        <h4>Give feedback on my outline</h4>
+        <p><strong>Your attempt:</strong> Thesis: Hunting in California wiped out the northern elephant seal. 1. Seals were hunted for oil in the 1800s. 2. By the 1890s, very few were left. 3. Seals live on California beaches again today.</p>
+        <p><strong>Example reply:</strong> Your first two points follow the history in order. Your thesis says the seals were wiped out, but your third point shows they came back. How could you revise the thesis so it covers both the decline and the recovery? What evidence will you use to explain how they recovered?</p>
+        <p><strong>What you practice:</strong> You revise your own argument after feedback on a specific weakness.</p>
+      </article>
+    </div>
+
+    <!-- CODE LAB -->
+    <div id="panel-code" class="lab" role="tabpanel" aria-labelledby="tab-code" data-tab="code" data-lab hidden>
+      <h3>Debugging code</h3>
+      <p><strong>Practice problem:</strong> This Python function should print the average of the scores, 90.0. It prints 63.333333333333336 instead.</p>
+      <pre><code>def average(scores):
+    total = 0
+    for i in range(1, len(scores)):
+        total += scores[i]
+    return total / len(scores)
+
+print(average([80, 90, 100]))</code></pre>
+
+      <fieldset data-lab-choices hidden>
+        <legend>Choose how to ask for help</legend>
+        <label><input type="radio" name="study-move-code" value="answer" checked> Fix my code</label>
+        <label><input type="radio" name="study-move-code" value="hint"> Give me a hint about where the bug is</label>
+        <label><input type="radio" name="study-move-code" value="feedback"> Explain why my fix didn't work</label>
+      </fieldset>
+
+      <p class="sr-only" role="status" data-lab-status></p>
+
+      <article class="finding" data-move="answer">
+        <h4>Fix my code</h4>
+        <p><strong>Example reply:</strong> The loop starts at index 1, so it skips the first score. Change the loop to <code>for score in scores:</code> and add <code>score</code> to the total. The function then prints 90.0.</p>
+        <p><strong>What you practice:</strong> You get working code, but you don't practice finding the bug yourself. Try explaining in your own words why the old loop was wrong.</p>
+      </article>
+
+      <article class="finding" data-move="hint">
+        <h4>Give me a hint about where the bug is</h4>
+        <p><strong>Example reply:</strong> The division looks fine, so check the loop. Add <code>print(i)</code> inside it. Which positions in the list does it visit, and which one is missing?</p>
+        <p><strong>What you practice:</strong> You trace the program yourself and find the bug with a simple debugging habit.</p>
+      </article>
+
+      <article class="finding" data-move="feedback">
+        <h4>Explain why my fix didn't work</h4>
+        <p><strong>Your attempt:</strong> I thought the division was wrong, so I changed it to <code>total / (len(scores) - 1)</code>. Now it prints 95.0.</p>
+        <p><strong>Example reply:</strong> Dividing by the number of scores is correct for an average, so the bug is somewhere else. Print <code>total</code> before the return. It shows 190, but 80 + 90 + 100 is 270. Which score never got added?</p>
+        <p><strong>What you practice:</strong> You test your own idea, see why it didn't work, and look for the real cause.</p>
+      </article>
+    </div>
+  </div>
+      <p class="method-note"><strong>How students actually ask:</strong> These examples are written by our team, but
+        real student requests look similar. Anthropic analyzed 574,740 student conversations with its Claude chatbot and
+        found both requests for direct answers and collaborative back-and-forth, such as asking for explanations or
+        feedback. <a href="sources.html#src-11">[11] Anthropic (2025)</a>. <strong>Caution:</strong> The report was
+        published by the company that makes Claude and covers only its own product.</p>
+      <p><a href="research.html">Read the evidence on tutor design and independent practice</a></p>
+    </section>
+
+    <section id="numbers">
+      <h2>A quick view of the data</h2>
+      <p class="section-lead">These numbers show how common AI use has become. They describe reported behavior and
+        opinions, not learning outcomes.</p>
+      <div class="summary-grid">
+        <article class="summary-card">
+          <p class="number">54%</p>
+          <h3>U.S. teens used chatbots for schoolwork</h3>
+          <p>Pew surveyed 1,458 U.S. teens ages 13-17 in 2025. A separate RAND survey also found that 54% of students
+            used AI for schoolwork in 2025.</p>
+          <a class="text-link" href="sources.html#src-5">[5] Pew Research Center (2026)</a> · <a class="text-link"
+            href="sources.html#src-19">[19] RAND (2025)</a>
+        </article>
+        <article class="summary-card">
+          <p class="number">95%</p>
+          <h3>UK undergraduates used AI in some form</h3>
+          <p>HEPI surveyed 1,054 full-time UK undergraduates in 2025.</p>
+          <a class="text-link" href="sources.html#src-10">[10] HEPI (2026)</a>
+        </article>
+      </div>
+      <p><a href="data.html">See the data charts and survey details →</a></p>
+    </section>
     <section>
       <h2>Explore the project</h2>
       <div class="page-list">
-        <article><h3><a href="data.html">Data and charts</a></h3><p>Survey numbers, definitions, sample sizes, and cautions about comparison.</p></article>
-        <article><h3><a href="research.html">Benefits and risks</a></h3><p>What learning studies suggest and where the evidence is still limited.</p></article>
-        <article><h3><a href="sources.html">Complete source list</a></h3><p>All 21 sources with notes on their uses and limitations.</p></article>
-        <article><h3><a href="about.html">About this project</a></h3><p>Scope, method, limitations, team responsibilities, maintenance, and AI use.</p></article>
+        <article>
+          <h3><a href="data.html">Data and charts</a></h3>
+          <p>Survey numbers, definitions, sample sizes, and cautions about comparison.</p>
+        </article>
+        <article>
+          <h3><a href="research.html">Benefits and risks</a></h3>
+          <p>What learning studies suggest and where the evidence is still limited.</p>
+        </article>
+        <article>
+          <h3><a href="sources.html">Complete source list</a></h3>
+          <p>All 21 sources with notes on their uses and limitations.</p>
+        </article>
+        <article>
+          <h3><a href="about.html">About this project</a></h3>
+          <p>Scope, method, limitations, team responsibilities, maintenance, and AI use.</p>
+        </article>
       </div>
     </section>
   </main>
 
-  <footer><p><strong>Team hoops then eats</strong> · CSE 194 · Fall 2026 · Last updated November 30, 2026 · <a href="about.html#ai-use">AI use disclosure</a></p><p><a href="about.html#maintenance">Maintenance and contact</a></p></footer>
+  <footer>
+    <p><strong>Team hoops then eats</strong> · CSE 194 · Fall 2026 · Last updated November 30, 2026 · <a
+        href="about.html#ai-use">AI use disclosure</a></p>
+    <p><a href="about.html#maintenance">Maintenance and contact</a></p>
+  </footer>
 </body>
+
 </html>
