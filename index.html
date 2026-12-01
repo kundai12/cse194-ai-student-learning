@@ -90,6 +90,41 @@
         </article>
       </div>
 
+      <div class="lab" data-lab>
+        <h3>Debugging code</h3>
+        <p><strong>Practice problem:</strong> This Python function should print the average of the scores, 90.0. It prints 63.333333333333336 instead.</p>
+<pre><code>def average(scores):
+    total = 0
+    for i in range(1, len(scores)):
+        total += scores[i]
+    return total / len(scores)
+
+print(average([80, 90, 100]))</code></pre>
+        <fieldset data-lab-choices hidden>
+          <legend>Choose how to ask for help</legend>
+          <label><input type="radio" name="study-move-code" value="answer" checked> Fix my code</label>
+          <label><input type="radio" name="study-move-code" value="hint"> Give me a hint about where the bug is</label>
+          <label><input type="radio" name="study-move-code" value="feedback"> Explain why my fix didn't work</label>
+        </fieldset>
+        <p class="sr-only" role="status" data-lab-status></p>
+        <article class="finding" data-move="answer">
+          <h4>Fix my code</h4>
+          <p><strong>Example reply:</strong> The loop starts at index 1, so it skips the first score. Change the loop to <code>for score in scores:</code> and add <code>score</code> to the total. The function then prints 90.0.</p>
+          <p><strong>What you practice:</strong> You get working code, but you don't practice finding the bug yourself. Try explaining in your own words why the old loop was wrong.</p>
+        </article>
+        <article class="finding" data-move="hint">
+          <h4>Give me a hint about where the bug is</h4>
+          <p><strong>Example reply:</strong> The division looks fine, so check the loop. Add <code>print(i)</code> inside it. Which positions in the list does it visit, and which one is missing?</p>
+          <p><strong>What you practice:</strong> You trace the program yourself and find the bug with a simple debugging habit.</p>
+        </article>
+        <article class="finding" data-move="feedback">
+          <h4>Explain why my fix didn't work</h4>
+          <p><strong>Your attempt:</strong> I thought the division was wrong, so I changed it to <code>total / (len(scores) - 1)</code>. Now it prints 95.0.</p>
+          <p><strong>Example reply:</strong> Dividing by the number of scores is correct for an average, so the bug is somewhere else. Print <code>total</code> before the return. It shows 190, but 80 + 90 + 100 is 270. Which score never got added?</p>
+          <p><strong>What you practice:</strong> You test your own idea, see why it didn't work, and look for the real cause.</p>
+        </article>
+      </div>
+
       <p class="method-note"><strong>How students actually ask:</strong> These examples are written by our team, but real student requests look similar. Anthropic analyzed 574,740 student conversations with its Claude chatbot and found both requests for direct answers and collaborative back-and-forth, such as asking for explanations or feedback. <a href="sources.html#src-11">[11] Anthropic (2025)</a>. <strong>Caution:</strong> The report was published by the company that makes Claude and covers only its own product.</p>
       <p><a href="research.html">Read the evidence on tutor design and independent practice</a></p>
     </section>

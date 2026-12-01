@@ -1,6 +1,6 @@
 # AI and Student Learning
 
-This is a CSE 194 group project at UC San Diego. The site brings together surveys and research about how students use AI and how different kinds of AI help can affect learning. The Study-Move Lab uses a math problem and an essay assignment to compare asking AI for a finished answer, for help getting started, and for feedback on a student's own work.
+This is a CSE 194 group project at UC San Diego. The site brings together surveys and research about how students use AI and how different kinds of AI help can affect learning. The Study-Move Lab uses a math problem, an essay assignment, and a short Python debugging task to compare asking AI for a finished answer, for help getting started, and for feedback on a student's own work.
 
 [Open the live website](https://kundai12.github.io/cse194-ai-student-learning/)
 
