@@ -32,31 +32,64 @@
 
     <section id="study-lab">
       <h2>Study-Move Lab</h2>
-      <p>Try three ways to ask for help with the same problem. These replies are written examples.</p>
-      <p><strong>Practice problem:</strong> Solve 3(x − 2) = 12.</p>
-      <fieldset id="lab-choices" hidden>
-        <legend>Choose how to ask for help</legend>
-        <label><input type="radio" name="study-move" value="answer" checked> Give me the answer</label>
-        <label><input type="radio" name="study-move" value="hint"> Give me a hint</label>
-        <label><input type="radio" name="study-move" value="feedback"> Check my reasoning</label>
-      </fieldset>
-      <p id="lab-status" class="sr-only" role="status"></p>
-      <article class="finding" data-move="answer">
-        <h3>Give me the answer</h3>
-        <p><strong>Example reply:</strong> Divide both sides by 3 to get x − 2 = 4. Add 2 to both sides. The answer is x = 6.</p>
-        <p><strong>What you practice:</strong> You can follow a worked solution. Try solving a similar problem on your own to check what stuck.</p>
-      </article>
-      <article class="finding" data-move="hint">
-        <h3>Give me a hint</h3>
-        <p><strong>Example reply:</strong> What operation would undo the multiplication by 3? Apply it to both sides, then decide how to isolate x.</p>
-        <p><strong>What you practice:</strong> You choose and carry out each step yourself.</p>
-      </article>
-      <article class="finding" data-move="feedback">
-        <h3>Check my reasoning</h3>
-        <p><strong>Your attempt:</strong> I divided both sides by 3, got x − 2 = 4, then subtracted 2 to get x = 2.</p>
-        <p><strong>Example reply:</strong> Your first step is correct. To undo subtracting 2 from x, what should you do to both sides?</p>
-        <p><strong>What you practice:</strong> You explain your work and correct a specific mistake.</p>
-      </article>
+      <p>Try three ways to ask for help with the same task. These replies are written examples.</p>
+
+      <div class="lab" data-lab>
+        <h3>Math problem</h3>
+        <p><strong>Practice problem:</strong> Solve 3(x − 2) = 12.</p>
+        <fieldset data-lab-choices hidden>
+          <legend>Choose how to ask for help</legend>
+          <label><input type="radio" name="study-move-math" value="answer" checked> Give me the answer</label>
+          <label><input type="radio" name="study-move-math" value="hint"> Give me a hint</label>
+          <label><input type="radio" name="study-move-math" value="feedback"> Check my reasoning</label>
+        </fieldset>
+        <p class="sr-only" role="status" data-lab-status></p>
+        <article class="finding" data-move="answer">
+          <h4>Give me the answer</h4>
+          <p><strong>Example reply:</strong> Divide both sides by 3 to get x − 2 = 4. Add 2 to both sides. The answer is x = 6.</p>
+          <p><strong>What you practice:</strong> You can follow a worked solution. Try solving a similar problem on your own to check what stuck.</p>
+        </article>
+        <article class="finding" data-move="hint">
+          <h4>Give me a hint</h4>
+          <p><strong>Example reply:</strong> What operation would undo the multiplication by 3? Apply it to both sides, then decide how to isolate x.</p>
+          <p><strong>What you practice:</strong> You choose and carry out each step yourself.</p>
+        </article>
+        <article class="finding" data-move="feedback">
+          <h4>Check my reasoning</h4>
+          <p><strong>Your attempt:</strong> I divided both sides by 3, got x − 2 = 4, then subtracted 2 to get x = 2.</p>
+          <p><strong>Example reply:</strong> Your first step is correct. To undo subtracting 2 from x, what should you do to both sides?</p>
+          <p><strong>What you practice:</strong> You explain your work and correct a specific mistake.</p>
+        </article>
+      </div>
+
+      <div class="lab" data-lab>
+        <h3>Essay assignment</h3>
+        <p><strong>Practice prompt:</strong> Write an essay on how human activity in 19th-century California affected the northern elephant seal.</p>
+        <fieldset data-lab-choices hidden>
+          <legend>Choose how to ask for help</legend>
+          <label><input type="radio" name="study-move-essay" value="answer" checked> Write the essay for me</label>
+          <label><input type="radio" name="study-move-essay" value="hint"> Help me get started</label>
+          <label><input type="radio" name="study-move-essay" value="feedback"> Give feedback on my outline</label>
+        </fieldset>
+        <p class="sr-only" role="status" data-lab-status></p>
+        <article class="finding" data-move="answer">
+          <h4>Write the essay for me</h4>
+          <p><strong>Example reply:</strong> “In the 1800s, hunters along the California coast killed northern elephant seals for the oil in their blubber. By the end of the century, the species was thought to be extinct…” The reply continues with a complete essay, including a thesis, body paragraphs, and a conclusion.</p>
+          <p><strong>What you practice:</strong> You read a finished essay, but you skip choosing a focus, finding evidence, and organizing an argument. If your course allows it, compare it with an outline you wrote first.</p>
+        </article>
+        <article class="finding" data-move="hint">
+          <h4>Help me get started</h4>
+          <p><strong>Example reply:</strong> Start by narrowing the topic. Do you want to explain why the seals were hunted, how close they came to disappearing, or how they recovered? Pick one, then look for two reliable sources on it, such as a government wildlife agency or a scientific article. What claim could those sources help you support?</p>
+          <p><strong>What you practice:</strong> You choose the focus, find the evidence, and build the argument yourself.</p>
+        </article>
+        <article class="finding" data-move="feedback">
+          <h4>Give feedback on my outline</h4>
+          <p><strong>Your attempt:</strong> Thesis: Hunting in California wiped out the northern elephant seal. 1. Seals were hunted for oil in the 1800s. 2. By the 1890s, very few were left. 3. Seals live on California beaches again today.</p>
+          <p><strong>Example reply:</strong> Your first two points follow the history in order. Your thesis says the seals were wiped out, but your third point shows they came back. How could you revise the thesis so it covers both the decline and the recovery? What evidence will you use to explain how they recovered?</p>
+          <p><strong>What you practice:</strong> You revise your own argument after feedback on a specific weakness.</p>
+        </article>
+      </div>
+
       <p><a href="research.html">Read the evidence on tutor design and independent practice</a></p>
     </section>
 
