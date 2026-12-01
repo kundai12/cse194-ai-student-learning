@@ -42,4 +42,4 @@ After the course ends, we plan to keep the site available as a course project. W
 
 ## AI use disclosure
 
-Our team used AI tools, including Claude, to help write and edit code for this website and to help edit text. Team members chose the topic and sources, reviewed AI suggestions, and checked the statistics and citations against the original sources. The same disclosure appears on the site's About page.
+Our team used AI tools, including Claude, to help write and edit code for this website and to help edit text. Team members chose the topic and sources, reviewed AI suggestions, and checked the statistics and citations against the original sources. The same disclosure, with examples of prompts used when creating the project, appears on the site's [About page](https://kundai12.github.io/cse194-ai-student-learning/about.html#ai-use).
